@@ -1,4 +1,4 @@
-# 📊 Sales Performance & Predictive Analytics Dashboard
+# 📊 Final Project Sales Performance & Predictive Analytics Dashboard
 
 ---
 
@@ -127,6 +127,89 @@ Yeh dashboard sirf past sales ko visualize nahi karta, balki future trends ko sa
 ## 👨‍💻 Author
 
 **Dhairy patel**
+Aspiring Data Analyst
+
+---
+
+# 📊 Practical Test Dashboard Project
+
+## 📌 Project Overview
+
+This project is an **interactive Excel Dashboard** created to analyze and visualize data effectively. It helps in tracking key metrics, identifying trends, and making data-driven decisions.
+
+---
+
+## ⚙️ Tools & Technologies Used
+
+* Microsoft Excel
+* Pivot Tables
+* Pivot Charts
+* Data Cleaning Techniques
+* Formulas & Functions
+
+---
+
+## 📊 Features of Dashboard
+
+* 📈 Dynamic charts for data visualization
+* 📅 Time-based analysis
+* 📊 Summary metrics (KPIs)
+* 🔍 Easy filtering using slicers
+* 📉 Trend analysis
+
+---
+
+## 🧮 Key Components
+
+* Data Cleaning & Preparation
+* Pivot Table Analysis
+* Interactive Charts
+* Dashboard Design
+
+---
+
+## 📊 Insights Derived
+
+* Identified key trends in data
+* Compared performance across categories
+* Highlighted important patterns for decision-making
+
+---
+
+## 📁 Deliverables
+
+* ✅ Excel Dashboard File (`.xlsx`)
+* ✅ Interactive Visual Dashboard
+
+---
+
+## 📸 Dashboard Preview
+
+<img width="1006" height="603" alt="image" src="https://github.com/user-attachments/assets/7210d20a-1b02-42e6-a52b-403cfe6607f6" />
+<img width="1384" height="565" alt="image" src="https://github.com/user-attachments/assets/186a625d-fffe-4d88-81a7-6d341edc52e4" />
+
+
+
+---
+
+## 🚀 How to Use
+
+1. Download the Excel file
+2. Open in Microsoft Excel
+3. Use slicers and filters to explore data
+4. Analyze charts and KPIs
+
+---
+
+## 🎯 Conclusion
+
+This Excel dashboard provides a clear and interactive way to analyze data and supports better business insights.
+
+---
+
+## 👨‍💻 Author
+
+**Dhairya patel**
 Aspiring Data Analyst
 
 ---
